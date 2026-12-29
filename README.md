@@ -1,7 +1,10 @@
 # roderman-cmd.github.io
 
-Web pages for Roderman's apps, published with GitHub Pages.
+FitTracker's old web pages. They moved to https://roderman-apps.pages.dev, and every page here only sends people there:
 
-- `fittracker/`: FitTracker's home page, `fittracker/support/` and `fittracker/privacy/`. The app's Settings and its App Store Connect listing link to these. The source is the `Website/` folder in the FitTracker repository; change them there and copy them here.
+- `fittracker/` and `fittracker/support/` go to the home page, which has the support details.
+- `fittracker/privacy/` goes to the privacy policy.
+
+Don't put anything else here: the current site has the only copy of the policy.
 
 `.nojekyll` makes GitHub Pages serve the files as they are.
